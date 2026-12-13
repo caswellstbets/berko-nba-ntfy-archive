@@ -2,6 +2,10 @@
 
 Newest first. Written automatically each time a check finds something.
 
+## 2026-12-13 02:11 UTC
+
+- Added `OSA4zvUu82YR` (2026-12-12 14:30 UTC): PAPER MLB 2026-12-12: no edges
+
 ## 2026-12-11 20:09 UTC
 
 - Added `T5sCYFHZu7AS` (2026-12-11 14:30 UTC): PAPER MLB 2026-12-11: no edges
